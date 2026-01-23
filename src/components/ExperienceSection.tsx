@@ -61,7 +61,7 @@ const ExperienceSection = () => {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="relative overflow-hidden rounded-sm">
+            <div className="relative overflow-hidden rounded-3xl">
               <img
                 src={interiorImg}
                 alt="Diala Restaurant Interior"
@@ -70,7 +70,7 @@ const ExperienceSection = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-diala-green/30 to-transparent" />
             </div>
             {/* Decorative element */}
-            <div className="absolute -bottom-6 -right-6 w-32 h-32 border-2 border-diala-gold/30 rounded-sm -z-10" />
+            <div className="absolute -bottom-6 -right-6 w-32 h-32 border-2 border-diala-gold/30 rounded-3xl -z-10" />
           </motion.div>
 
           {/* Experience Cards */}
@@ -83,7 +83,7 @@ const ExperienceSection = () => {
                 transition={{ duration: 0.6, delay: 0.2 + index * 0.15 }}
                 className="luxury-card group"
               >
-                <div className="w-12 h-12 rounded-full bg-diala-gold/10 flex items-center justify-center mb-4 group-hover:bg-diala-gold/20 transition-colors">
+                <div className="w-12 h-12 rounded-2xl bg-diala-gold/10 flex items-center justify-center mb-4 group-hover:bg-diala-gold/20 transition-colors">
                   <exp.icon className="w-6 h-6 text-diala-gold" />
                 </div>
                 <h3 className="font-display text-xl text-diala-green mb-2">

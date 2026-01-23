@@ -19,21 +19,21 @@ const Footer = () => {
           <div className="flex items-center gap-6">
             <a
               href="#"
-              className="w-10 h-10 rounded-full border border-diala-gold/30 flex items-center justify-center text-diala-gold hover:bg-diala-gold hover:text-diala-cream transition-all duration-300"
+              className="w-10 h-10 rounded-xl border border-diala-gold/30 flex items-center justify-center text-diala-gold hover:bg-diala-gold hover:text-diala-cream transition-all duration-300"
               aria-label="Instagram"
             >
               <Instagram size={18} />
             </a>
             <a
               href="#"
-              className="w-10 h-10 rounded-full border border-diala-gold/30 flex items-center justify-center text-diala-gold hover:bg-diala-gold hover:text-diala-cream transition-all duration-300"
+              className="w-10 h-10 rounded-xl border border-diala-gold/30 flex items-center justify-center text-diala-gold hover:bg-diala-gold hover:text-diala-cream transition-all duration-300"
               aria-label="Facebook"
             >
               <Facebook size={18} />
             </a>
             <a
               href="#"
-              className="w-10 h-10 rounded-full border border-diala-gold/30 flex items-center justify-center text-diala-gold hover:bg-diala-gold hover:text-diala-cream transition-all duration-300"
+              className="w-10 h-10 rounded-xl border border-diala-gold/30 flex items-center justify-center text-diala-gold hover:bg-diala-gold hover:text-diala-cream transition-all duration-300"
               aria-label="Location"
             >
               <MapPin size={18} />

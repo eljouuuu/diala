@@ -62,7 +62,7 @@ const HospitalitySection = () => {
               transition={{ duration: 0.6, delay: 0.2 + index * 0.15 }}
               className="text-center group"
             >
-              <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-diala-green flex items-center justify-center group-hover:bg-diala-gold transition-colors duration-500">
+              <div className="w-20 h-20 mx-auto mb-6 rounded-2xl bg-diala-green flex items-center justify-center group-hover:bg-diala-gold transition-colors duration-500">
                 <item.icon className="w-8 h-8 text-diala-gold group-hover:text-diala-cream transition-colors duration-500" />
               </div>
               <h3 className="font-display text-xl text-diala-green mb-3">
@@ -80,7 +80,7 @@ const HospitalitySection = () => {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={isVisible ? { opacity: 1, scale: 1 } : {}}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="mt-20 bg-diala-green text-center py-16 px-8 rounded-sm relative overflow-hidden"
+          className="mt-20 bg-diala-green text-center py-16 px-8 rounded-3xl relative overflow-hidden"
         >
           <div className="absolute inset-0 opacity-10">
             <div className="absolute top-0 left-0 w-64 h-64 border border-diala-gold rounded-full -translate-x-1/2 -translate-y-1/2" />

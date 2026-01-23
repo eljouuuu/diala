@@ -156,7 +156,7 @@
 
   /* Buttons */
   .btn-primary {
-    @apply inline-flex items-center justify-center px-8 py-4 text-sm font-medium tracking-wider uppercase transition-all duration-300;
+    @apply inline-flex items-center justify-center px-8 py-4 text-sm font-medium tracking-wider uppercase transition-all duration-300 rounded-full;
     background: hsl(var(--diala-gold));
     color: hsl(var(--diala-cream));
     letter-spacing: 0.15em;
@@ -169,7 +169,7 @@
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center px-8 py-4 text-sm font-medium tracking-wider uppercase transition-all duration-300 border-2;
+    @apply inline-flex items-center justify-center px-8 py-4 text-sm font-medium tracking-wider uppercase transition-all duration-300 border-2 rounded-full;
     border-color: hsl(var(--diala-cream));
     color: hsl(var(--diala-cream));
     letter-spacing: 0.15em;
@@ -182,7 +182,7 @@
   }
 
   .btn-outline-gold {
-    @apply inline-flex items-center justify-center px-8 py-4 text-sm font-medium tracking-wider uppercase transition-all duration-300 border-2;
+    @apply inline-flex items-center justify-center px-8 py-4 text-sm font-medium tracking-wider uppercase transition-all duration-300 border-2 rounded-full;
     border-color: hsl(var(--diala-gold));
     color: hsl(var(--diala-gold));
     letter-spacing: 0.15em;
@@ -202,6 +202,7 @@
   .section-dark {
     background: hsl(var(--diala-green));
     color: hsl(var(--diala-cream));
+    @apply rounded-[2rem] mx-4 md:mx-8;
   }
 
   .section-light {
@@ -227,7 +228,7 @@
 
   /* Card styling */
   .luxury-card {
-    @apply p-8 transition-all duration-500;
+    @apply p-8 transition-all duration-500 rounded-2xl;
     background: hsl(var(--diala-cream));
     box-shadow: var(--shadow-soft);
   }
@@ -239,9 +240,9 @@
 
   /* Review card */
   .review-card {
-    @apply p-8 relative;
+    @apply p-8 relative rounded-2xl;
     background: hsl(var(--diala-cream));
-    border-left: 3px solid hsl(var(--diala-gold));
+    border-left: 4px solid hsl(var(--diala-gold));
   }
 
   /* Image overlay */
