@@ -42,7 +42,7 @@ const WhoItsForSection = () => {
               transition={{ duration: 0.5, delay: 0.1 + index * 0.1 }}
               className="text-center group cursor-default"
             >
-              <div className="w-16 h-16 mx-auto mb-4 rounded-full border-2 border-diala-gold/30 flex items-center justify-center group-hover:border-diala-gold group-hover:bg-diala-gold/10 transition-all duration-300">
+              <div className="w-16 h-16 mx-auto mb-4 rounded-2xl border-2 border-diala-gold/30 flex items-center justify-center group-hover:border-diala-gold group-hover:bg-diala-gold/10 transition-all duration-300">
                 <item.icon className="w-7 h-7 text-diala-gold" />
               </div>
               <p className="font-display text-sm text-diala-cream group-hover:text-diala-gold transition-colors">

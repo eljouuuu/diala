@@ -68,7 +68,7 @@ const CuisineSection = () => {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="relative overflow-hidden rounded-sm">
+            <div className="relative overflow-hidden rounded-3xl">
               <img
                 src={mezzaImg}
                 alt="Lebanese Mezza Spread"
@@ -76,10 +76,10 @@ const CuisineSection = () => {
               />
             </div>
             {/* Decorative element */}
-            <div className="absolute -top-6 -left-6 w-32 h-32 border-2 border-diala-gold/30 rounded-sm -z-10" />
+            <div className="absolute -top-6 -left-6 w-32 h-32 border-2 border-diala-gold/30 rounded-3xl -z-10" />
             
             {/* Quote overlay */}
-            <div className="absolute bottom-8 left-8 right-8 bg-diala-green/90 backdrop-blur-sm p-6 rounded-sm">
+            <div className="absolute bottom-8 left-8 right-8 bg-diala-green/90 backdrop-blur-sm p-6 rounded-2xl">
               <p className="font-display text-xl italic text-diala-cream">
                 "Generous portions, authentic flavors"
               </p>
