@@ -12,7 +12,6 @@ const HeroSection = () => {
   });
 
   const y = useTransform(scrollYProgress, [0, 1], ['0%', '20%']);
-  const opacity = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
 
   return (
     <section
@@ -30,10 +29,7 @@ const HeroSection = () => {
       </motion.div>
 
       {/* Content Grid */}
-      <motion.div
-        style={{ opacity }}
-        className="container mx-auto h-full"
-      >
+      <div className="container mx-auto h-full">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center min-h-[70vh]">
           {/* Left Content */}
           <div className="order-2 lg:order-1">
@@ -160,7 +156,7 @@ const HeroSection = () => {
             </div>
           </motion.div>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 };
